@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en" data-register="paper">
+<head>
+<title>How fixed species became evolution: 1749–1859</title>
+<meta name="plannotator-theme" content="host">
+<link rel="stylesheet" href="kit.css" data-ve-kit>
+<style>
+:root {
+  --background: oklch(0.97 0.005 260);
+  --foreground: oklch(0.18 0.02 260);
+  --card: oklch(1 0 0);
+  --muted: oklch(0.92 0.01 260);
+  --muted-foreground: oklch(0.40 0.02 260);
+  --primary: oklch(0.50 0.25 280);
+  --secondary: oklch(0.50 0.18 180);
+  --accent: oklch(0.60 0.22 50);
+  --destructive: oklch(0.50 0.25 25);
+  --success: oklch(0.45 0.20 150);
+  --warning: oklch(0.55 0.18 85);
+  --border: oklch(0.88 0.01 260);
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', ui-monospace, monospace;
+  --font-display: ui-serif, Georgia, 'Times New Roman', serif;
+  --bg: var(--background);
+  --surface: var(--card);
+  --text: var(--foreground);
+  --text-dim: var(--muted-foreground);
+  --accent-dim: color-mix(in oklab, var(--primary) 12%, transparent);
+  --accent-2: var(--accent);
+  --accent-3: var(--secondary);
+  --success2: var(--success);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: oklch(0.15 0.02 260);
+    --foreground: oklch(0.90 0.01 260);
+    --card: oklch(0.22 0.02 260);
+    --muted: oklch(0.26 0.02 260);
+    --muted-foreground: oklch(0.72 0.02 260);
+    --primary: oklch(0.75 0.18 280);
+    --accent: oklch(0.70 0.20 60);
+    --border: oklch(0.35 0.02 260);
+  }
+}
+.tl-seg { fill: var(--accent-dim); }
+.tl-seg-t { font: 700 14px/1.2 var(--font-mono); fill: var(--text-dim); letter-spacing: 0.02em; }
+.tl-tick { stroke: var(--border); stroke-width: 1; }
+.tl-spine { stroke: var(--border); stroke-width: 1.5; }
+.tl-year { font: 700 14px var(--font-mono); fill: var(--text); }
+.tl-name { font: 600 15px var(--font-sans); fill: var(--text); }
+.tl-sub { font: italic 15px var(--font-sans); fill: var(--text-dim); }
+.tl-dot { fill: var(--card); stroke: var(--border); stroke-width: 1.5; }
+.tl-dot-key { fill: var(--primary); stroke: var(--primary); }
+.tl-note { font: italic 11px var(--font-sans); fill: var(--text-dim); }
+.ev { display: grid; grid-template-columns: 120px 1fr; gap: var(--s-4); padding: var(--s-4) 0; border-top: 1px solid var(--border); }
+.ev-date { font: 700 13px var(--font-mono); color: var(--text); }
+.ev-date small { display: block; font: 400 11px var(--font-mono); color: var(--text-dim); margin-top: 2px; }
+.ev h3 { font-family: var(--font-display); margin: 0 0 var(--s-2); }
+.ev .idea { font-size: 0.9em; color: var(--text-dim); }
+.pick { background: var(--card); border: 1.5px solid var(--border); border-radius: 10px; padding: var(--s-4); }
+.pick + .pick { margin-top: var(--s-5); }
+.pick h3 { margin: var(--s-2) 0 var(--s-2); font-family: var(--font-display); }
+</style>
+</head>
+<body>
+<nav class="ve-toc" aria-label="Sections"><div><a href="#events">Events</a><a href="#discussion">Discussion post</a><a href="#rubric">Rubric check</a><a href="#sources">Sources</a></div><span class="pos"></span></nav>
+<main>
+<header>
+<p class="eyebrow">Study guide · Theory of Evolution Timeline</p>
+<h1>How fixed species became evolution</h1>
+<p class="lead">Seven events between 1749 and 1859 replaced <b>“species never change”</b> with natural selection — exactly the arc the rubric grades.</p>
+<p class="meta">assignment · 30 pts + 10 pt discussion · sources at the end</p>
+</header>
+<figure id="arc">
+<div class="frame"><svg class="ve-svg" viewBox="0 0 920 330" aria-label="Timeline of evolutionary thought from fixed species to natural selection">
+<g>
+<rect class="tl-seg" x="40" y="58" width="165" height="52" rx="4"/>
+<text class="tl-seg-t" x="122" y="82" text-anchor="middle">SPECIES ARE</text>
+<text class="tl-seg-t" x="122" y="98" text-anchor="middle">FIXED</text>
+<rect class="tl-seg" x="205" y="58" width="130" height="52" rx="4"/>
+<text class="tl-seg-t" x="270" y="74" text-anchor="middle">SPECIES CAN</text>
+<text class="tl-seg-t" x="270" y="90" text-anchor="middle">CHANGE</text>
+<text class="tl-seg-t" x="270" y="106" text-anchor="middle">(DEBATED)</text>
+<rect class="tl-seg" x="335" y="58" width="130" height="52" rx="4"/>
+<text class="tl-seg-t" x="400" y="82" text-anchor="middle">MORE BORN</text>
+<text class="tl-seg-t" x="400" y="98" text-anchor="middle">THAN SURVIVE</text>
+<rect class="tl-seg" x="465" y="58" width="130" height="52" rx="4"/>
+<text class="tl-seg-t" x="530" y="74" text-anchor="middle">EVOLUTION</text>
+<text class="tl-seg-t" x="530" y="90" text-anchor="middle">IS REAL</text>
+<text class="tl-seg-t" x="530" y="106" text-anchor="middle">· HOW?</text>
+<rect class="tl-seg" x="595" y="58" width="130" height="52" rx="4"/>
+<text class="tl-seg-t" x="660" y="74" text-anchor="middle">SELECTION</text>
+<text class="tl-seg-t" x="660" y="90" text-anchor="middle">FOUND ·</text>
+<text class="tl-seg-t" x="660" y="106" text-anchor="middle">UNPUBLISHED</text>
+<rect class="tl-seg" x="725" y="58" width="130" height="52" rx="4"/>
+<text class="tl-seg-t" x="790" y="82" text-anchor="middle">SELECTION</text>
+<text class="tl-seg-t" x="790" y="98" text-anchor="middle">ANNOUNCED</text>
+</g>
+<line class="tl-tick" x1="75" y1="110" x2="75" y2="142"/>
+<line class="tl-tick" x1="205" y1="110" x2="205" y2="142"/>
+<line class="tl-tick" x1="335" y1="110" x2="335" y2="142"/>
+<line class="tl-tick" x1="465" y1="110" x2="465" y2="142"/>
+<line class="tl-tick" x1="595" y1="110" x2="595" y2="142"/>
+<line class="tl-tick" x1="725" y1="110" x2="725" y2="142"/>
+<line class="tl-tick" x1="855" y1="110" x2="855" y2="142"/>
+<line class="tl-spine" x1="40" y1="170" x2="880" y2="170"/>
+<circle class="tl-dot" cx="75" cy="170" r="7"/>
+<circle class="tl-dot" cx="205" cy="170" r="7"/>
+<circle class="tl-dot tl-dot-key" cx="335" cy="170" r="7"/>
+<circle class="tl-dot" cx="465" cy="170" r="7"/>
+<circle class="tl-dot" cx="595" cy="170" r="7"/>
+<circle class="tl-dot" cx="725" cy="170" r="7"/>
+<circle class="tl-dot tl-dot-key" cx="855" cy="170" r="7"/>
+<text class="tl-year" x="75" y="156" text-anchor="middle">pre-1798</text>
+<text class="tl-name" x="75" y="196" text-anchor="middle">Predominant view</text>
+<text class="tl-sub" x="75" y="212" text-anchor="middle">special creation</text>
+<text class="tl-year" x="205" y="156" text-anchor="middle">1749</text>
+<text class="tl-name" x="205" y="196" text-anchor="middle">Leclerc (Buffon)</text>
+<text class="tl-sub" x="205" y="212" text-anchor="middle">Histoire Naturelle</text>
+<text class="tl-year" x="335" y="156" text-anchor="middle">1798</text>
+<text class="tl-name" x="335" y="196" text-anchor="middle">Malthus</text>
+<text class="tl-sub" x="335" y="212" text-anchor="middle">population essay</text>
+<text class="tl-year" x="465" y="156" text-anchor="middle">1809</text>
+<text class="tl-name" x="465" y="196" text-anchor="middle">Lamarck</text>
+<text class="tl-sub" x="465" y="212" text-anchor="middle">first full theory</text>
+<text class="tl-year" x="595" y="156" text-anchor="middle">1831–36</text>
+<text class="tl-name" x="595" y="196" text-anchor="middle">Darwin</text>
+<text class="tl-sub" x="595" y="212" text-anchor="middle">Beagle voyage</text>
+<text class="tl-year" x="725" y="156" text-anchor="middle">1858</text>
+<text class="tl-name" x="725" y="196" text-anchor="middle">Wallace</text>
+<text class="tl-sub" x="725" y="212" text-anchor="middle">Ternate essay</text>
+<text class="tl-year" x="855" y="156" text-anchor="middle">1859</text>
+<text class="tl-name" x="855" y="196" text-anchor="middle">On the Origin</text>
+<text class="tl-sub" x="855" y="212" text-anchor="middle">of Species</text>
+</svg></div>
+<figcaption><span class="fig-n"></span>Each event rewrites the dominant thought: the band above the spine shows what people believed in each stretch, and every dot breaks it — starting with fixed species, ending with Darwin’s book. The filled dots are the pivots: the mechanism (Malthus 1798) and the synthesis (Origin 1859).</figcaption>
+</figure>
+<section id="events">
+<div class="sec-head"><p class="ve-label caps">Events</p><h2>Each event breaks the previous assumption</h2></div>
+<div class="events">
+<div class="ev">
+<div><p class="ev-date">pre-1798<small>dominant view</small></p></div>
+<div><h3>Predominant view — special creation</h3>
+<p>Almost everyone believed species were fixed and unchanging. The view came from biblical creation accounts, reinforced by Aristotle’s “Great Chain of Being” — every species created in its present form, arranged in a hierarchy from simple to complex. Fossils that did not match living animals were explained away as curiosities or Flood victims. There was no framework for species changing over time, because Earth was thought to be only a few thousand years old. Each later event is a direct challenge to this assumption.</p>
+<p class="idea">Picture to use: a Great Chain of Being engraving, or Noah’s Ark animal pairs.</p></div>
+</div>
+<div class="ev">
+<div><p class="ev-date">1749<small>36 volumes</small></p></div>
+<div><h3>Leclerc (Comte de Buffon) — Histoire Naturelle</h3>
+<p>Buffon published the first comprehensive account of the natural world without relying on scripture. Comparing Old World and New World animals, he noticed related species in different regions had variations, and proposed species could “degenerate” or improve from an original form in response to climate and environment. This directly contradicted the belief in fixed, separately created species, and the Sorbonne forced him to publicly retract it. Even so, he opened the door: he treated Earth as far older than scripture suggested and made natural history an empirical science. Darwin later called him the first modern author to treat evolution seriously.</p>
+<p class="idea">Picture to use: Buffon’s portrait, or the Histoire Naturelle title page.</p></div>
+</div>
+<div class="ev">
+<div><p class="ev-date">1798<small>the mechanism spark</small></p></div>
+<div><h3>Malthus — An Essay on the Principle of Population</h3>
+<p>Malthus was an English economist, not a biologist. He argued populations multiply geometrically while food grows only linearly, so famine, disease, and poverty are inevitable checks. The essay was a warning about human society, not about nature — but its core insight gave naturalists the mechanism for change: far more individuals are born than can possibly survive, so a constant struggle for existence decides who does. Darwin read it in 1838 and called it the spark that gave him “a theory by which to work”; Wallace credited it too. Malthus supplied the pressure; evolution supplied the outcome.</p>
+<p class="idea">Picture to use: the Essay title page, or a steep population curve against a flat food line.</p></div>
+</div>
+<div class="ev">
+<div><p class="ev-date">1809<small>rejected in its day</small></p></div>
+<div><h3>Lamarck — Philosophie Zoologique</h3>
+<p>Lamarck proposed the first coherent, fully developed theory of evolution: organisms change during their lifetimes in response to their environment and pass those changes to offspring. His famous example is giraffes stretching for high leaves and passing longer necks on — inheritance of acquired characteristics. He argued species were not fixed, replacing special creation with gradual change driven by use, disuse, and an inherent “complexifying force.” The predominant thought rejected him: his rival Cuvier used fossil evidence to ridicule adaptationism and defend fixity, and Lamarck died poor and blind. His mechanism turned out to be wrong, but he established that evolution happens and that species share common ancestry.</p>
+<p class="idea">Picture to use: the giraffe stretching engraving, or Lamarck’s portrait.</p></div>
+</div>
+<div class="ev">
+<div><p class="ev-date">1831–36<small>voyage, then 20 yrs of evidence</small></p></div>
+<div><h3>Darwin — the Beagle and natural selection</h3>
+<p>Darwin spent five years as naturalist aboard HMS Beagle, observing how species varied across South America and the Galápagos — mockingbirds and tortoises differed island by island, and fossil giant sloths resembled living ones. Back in England, reading Malthus in 1838 gave him the mechanism: in the struggle for existence, individuals with advantageous variations survive and reproduce, passing traits on — natural selection. He then sat on the theory for roughly 20 years, amassing evidence from breeders, biogeography, embryos, and fossils. Darwin’s theory replaced the predominant thought at every step: species were not fixed, not separately created, and needed no divine plan — only time, variation, and selection.</p>
+<p class="idea">Picture to use: HMS Beagle, the Galápagos finches, or Darwin’s notebook tree sketch.</p></div>
+</div>
+<div class="ev">
+<div><p class="ev-date">1858<small>co-discovery</small></p></div>
+<div><h3>Wallace — the Ternate essay</h3>
+<p>Wallace, a young naturalist collecting specimens in the Malay Archipelago, independently hit on natural selection while recovering from a fever — again by thinking about Malthus’s population checks. He wrote his ideas up and mailed the essay to Darwin, not knowing Darwin had held the same theory unpublished for two decades. Lyell and Hooker arranged for both papers to be read together at the Linnean Society in July 1858, so credit was shared. The independent arrival is powerful evidence for the theory’s soundness: two observers on opposite sides of the world, following the same evidence, reached the same mechanism. Wallace later co-founded the field of biogeography.</p>
+<p class="idea">Picture to use: a map of the Malay Archipelago, or Wallace’s portrait.</p></div>
+</div>
+<div class="ev">
+<div><p class="ev-date">1859<small>endpoint of the timeline</small></p></div>
+<div><h3>On the Origin of Species — the synthesis</h3>
+<p>Darwin rushed the book into print after the Wallace affair, condensing his “big species book” into one accessible volume. It made two arguments: that evolution — descent with modification — had happened, and that natural selection was its main mechanism. The book deliberately avoided human origins, saying only that “light will be thrown on the origin of man,” but everyone understood the implication, and the controversy climaxed at the 1860 Oxford debate between Bishop Wilberforce and Huxley. The predominant thought — fixed, separately created species — did not survive it. Within a decade or two, most working biologists accepted evolution.</p>
+<p class="idea">Picture to use: the first-edition title page, or the Oxford debate caricature.</p></div>
+</div>
+</div>
+</section>
+<section id="discussion">
+<div class="sec-head"><p class="ve-label caps">Discussion · 10 pts, separate grade</p><h2>Two evidence picks, already argued</h2></div>
+<p>The prompt asks for two events and how they were used as evidence. These two carry the most direct evidence and cover observation and mechanism.</p>
+<div class="pick">
+<p><span class="chip ok">Pick 1</span> <b>Darwin’s Beagle observations, 1831–1836</b></p>
+<h3>Pattern, before any mechanism</h3>
+<p>The geographic pattern of species was the evidence: mockingbirds and tortoises on the Galápagos differed island to island while staying recognizably related, and fossil giant sloths in South America resembled living armadillos. If species were separately created and fixed, near-identical neighbours would have no reason to vary, and extinct and living forms would have no reason to be related. The pattern only made sense if species descended with modification from common ancestors and spread out, changing as they went. This was direct observational evidence, collected before Darwin had a mechanism.</p>
+</div>
+<div class="pick">
+<p><span class="chip ok">Pick 2</span> <b>Malthus, 1798 → natural selection as the mechanism</b></p>
+<h3>The structure that turned observation into theory</h3>
+<p>Malthus’s population arithmetic — more offspring than resources can support — explained why some variations survive and spread. Darwin applied it to all species: since most offspring die, any heritable advantage compounds over generations. Wallace independently used the same Malthusian insight. That two naturalists, converging from different evidence, reached the identical mechanism is itself support for the theory’s soundness. Alternative pick if you prefer: Wallace 1858 — independent discovery as evidence the mechanism follows from the data.</p>
+</div>
+</section>
+<section id="rubric">
+<div class="sec-head"><p class="ve-label caps">Rubric check</p><h2>Every rubric row has a source in this research</h2></div>
+<div class="ve-table"><table>
+<thead><tr><th>Indicator</th><th>What this research supplies</th><th>Status</th></tr></thead>
+<tbody>
+<tr><td>Required content</td><td>All required scientists included with dates: Buffon, Malthus, Lamarck, Darwin, Wallace, plus the pre-Malthus view.</td><td><span class="chip ok">Ready</span></td></tr>
+<tr><td>Flow of timeline</td><td>Starts with predominant thought, ends with Darwin’s book; each event breaks the previous assumption.</td><td><span class="chip ok">Ready</span></td></tr>
+<tr><td>Creativity and structure</td><td>A picture idea and a distinct angle per event — not a list. Your design (fonts, colors) supplies the creative component.</td><td><span class="chip warn">Add your design</span></td></tr>
+<tr><td>Discussion board</td><td>Two evidence picks pre-argued above; responses to classmates still need posting in the thread.</td><td><span class="chip warn">Post in thread</span></td></tr>
+</tbody>
+</table></div>
+<p>Note one trap: the assignment lists Malthus before Leclerc, but real chronology is Buffon (1749) before Malthus (1798). A timeline graded on flow of thought runs chronological.</p>
+</section>
+<section class="sources" id="sources" aria-label="Sources"><p class="ve-label caps">Sources</p>
+<p><code>Timeline Research.md</code> — the full research file in this folder</p>
+<p><code>Theory of Evolution Timeline.pdf</code> — the assignment brief and rubric</p>
+<p><code>Histoire Naturelle</code> (1749) · <code>An Essay on the Principle of Population</code> (1798) · <code>Philosophie Zoologique</code> (1809) · <code>On the Origin of Species</code> (1859)</p>
+</section>
+</main>
+</body>
+</html>
