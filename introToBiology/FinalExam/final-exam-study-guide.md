@@ -7,7 +7,20 @@
 <details>
 <summary><strong>Q: Know the levels of organization (with examples of each)</strong></summary>
 
-**A:** Biology is a hierarchy from small to large — atom (smallest unit of matter retaining an element's properties; e.g. a carbon atom) → **molecule** (≥2 atoms chemically bonded; e.g. H₂O) → **macromolecule** (large polymer built from monomers; e.g. DNA, proteins) → **organelle** (membrane-enclosed structure inside a cell; e.g. mitochondrion, chloroplast) → **cell** (smallest fundamental unit of structure and function of life; e.g. a white blood cell) → **tissue** (group of similar cells with a similar function; e.g. skin/muscle tissue) → **organ** (collection of tissues doing a common job; e.g. stomach, heart) → **organ system** (functionally related organs; e.g. the digestive system) → **organism** (an individual living entity; e.g. one pine tree) → **population** (all individuals of one species in an area; e.g. all pine trees in a forest) → **community** (all populations in an area; e.g. the trees, insects, microbes of the forest) → **ecosystem** (community + abiotic, nonliving factors; e.g. the forest with its soil nitrogen and rainfall) → **biosphere** (all ecosystems on Earth; every zone of life, land to atmosphere).
+**A:** Biology is a hierarchy from small to large 
+- **atom** (smallest unit of matter retaining an element's properties; e.g. a carbon atom) -
+-  **molecule** (≥2 atoms chemically bonded; e.g. H₂O) 
+-  **macromolecule** (large polymer built from monomers; e.g. DNA, proteins) 
+-  **organelle** (membrane-enclosed structure inside a cell; e.g. mitochondrion, chloroplast) 
+-  **cell** (smallest fundamental unit of structure and function of life; e.g. a white blood cell) 
+-  **tissue** (group of similar cells with a similar function; e.g. skin/muscle tissue) 
+-  **organ** (collection of tissues doing a common job; e.g. stomach, heart) 
+-  **organ system** (functionally related organs; e.g. the digestive system) 
+-  **organism** (an individual living entity; e.g. one pine tree)   
+- **population** (all individuals of one species in an area; e.g. all pine trees in a forest) 
+- **community** (all populations in an area; e.g. the trees, insects, microbes of the forest) 
+- **ecosystem** (community + abiotic, nonliving factors; e.g. the forest with its soil nitrogen and rainfall) 
+- **biosphere** (all ecosystems on Earth; every zone of life, land to atmosphere).
 
 **Why:** Each level is nested inside the next, and emergent properties appear as you climb it — a stomach digests food, but no single stomach cell does; a forest cycles nutrients, but no single tree does. The instructor wants you to place any example at its correct level (a chloroplast is an organelle *inside* the cell level, not a "cell"), and to know that the **cell** is the cutoff for life: viruses fail this level, which is why they are not considered living.
 
